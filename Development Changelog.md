@@ -2,6 +2,7 @@
 
 ## 3 December 2026
 
+- Fixed a Pages deployment rerun collision: deploy attempt 2 found two artifacts both named `github-pages`. Upload and deploy now use a matching artifact name based on workflow run ID and attempt. Web Wiki commit `4e871f8` deployed successfully in run [47189585927](https://github.com/sw3defy/Creality-Helper-Script-Wiki-K2-Plus/actions/runs/47189585927); this is documentation infrastructure, not product acceptance.
 - Fixed the missing Option 04 Mainsail menu dispatch in the next development core (0.3.8-dev). It now enters the existing independently owned install/lifecycle path on port 4409. No printer contact or installation has occurred; target preflight and acceptance remain pending owner approval.
 - Actions run [47186300940](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/47186300940) passed 293/293 tests on Python 3.9.25 and 3.15.2 with Node.js and no skips. Offline CI is not physical acceptance.
 - Implemented offline integration of a reversible Full Fluidd presentation on 4408, including reference-bound metadata, lifecycle and recovery restoration.
