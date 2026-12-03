@@ -22,6 +22,15 @@ The current Full Fluidd route lifecycle has passed offline regression checks usi
 
 A prior Home-Z operation caused unexpected rearward movement and motor grinding before a native resistance fault. The cause remains unresolved; physical motion testing is suspended.
 
+## Project documentation
+
+- [[Current Development Status]]
+- [[Ports and Frontends]]
+- [[Stock Reference Library]]
+- [[Stock Integrity Checker]]
+- [[Recovery and Complete Uninstall]]
+- [[Development Changelog]]
+
 ## Documentation
 
 - [Current live development Wiki](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/)

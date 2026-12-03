@@ -1,0 +1,13 @@
+# Ports and frontend architecture
+
+| Component | Required port | Status |
+|---|---:|---|
+| Full Fluidd | 4408 | Reversible presentation through the native listener is implemented and offline tested; K2 target acceptance pending. |
+| Full Mainsail | 4409 | Required port; physical service acceptance pending. |
+| Native Creality Moonraker | 7125 | Remains authoritative. |
+| Native Fluidd | Original route on 4408 when Full Fluidd is disabled/removed | No separate native Fluidd port; restoration is mandatory. |
+| Camera integration | Option 05 | Separate feature; not bundled with Fluidd or Mainsail. |
+
+Creality Print retains its original native communication paths. Native touchscreen and CFS functions remain stock. Do not edit native nginx, firmware, scripts, macros, configuration, or services to implement a frontend.
+
+Legacy references to Full Fluidd 8088 or native Fluidd 8090 are superseded. These ports are preserved only as historical evidence.
