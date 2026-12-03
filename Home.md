@@ -7,7 +7,7 @@ Last updated: 3 December 2026.
 
 Latest offline verification on 3 December: GitHub Actions run [47186300940](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/47186300940) passed all 293 regressions on Python 3.9.25 and 3.15.2 with Node.js 26.13.1 and no skips. The next development core is 0.3.8-dev; its Option 04 Mainsail menu dispatch fix is offline tested. This does not mean Mainsail is installed or physically accepted.
 
-The Web Wiki deployment workflow now uses a unique Pages artifact name per run and rerun attempt. The correction deployed successfully in run [47189585927](https://github.com/sw3defy/Creality-Helper-Script-Wiki-K2-Plus/actions/runs/47189585927); live site checks passed for the current overview and feature pages.
+The Web Wiki deployment workflow retains the required `github-pages` artifact name and replaces same-run artifacts on reruns. This passed in run [47191668883](https://github.com/sw3defy/Creality-Helper-Script-Wiki-K2-Plus/actions/runs/47191668883). A previous custom-name attempt was not discoverable by deploy and has been removed.
 
 ## Architecture requirements
 

@@ -4,7 +4,7 @@
 
 The next development core is 0.3.8-dev. Offline review found the Option 04 Mainsail item was displayed but not dispatched; the menu now invokes the existing Mainsail lifecycle on port 4409. Actions run [47186300940](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/47186300940) passed 293/293 regressions on Python 3.9.25 and 3.15.2 with Node.js and no skips. These are offline results only; no printer contact or install occurred. Physical Mainsail service acceptance and separate Camera Option 05 acceptance remain pending. Historical physical tests do not accept the current frontend implementation.
 
-The separate Web Wiki Pages workflow has unique artifact names per run and attempt after a duplicate-artifact rerun failure. Current workflow run [47189585927](https://github.com/sw3defy/Creality-Helper-Script-Wiki-K2-Plus/actions/runs/47189585927) completed successfully; live page checks returned HTTP 200.
+The Web Wiki Pages workflow retains the required `github-pages` artifact name and uses overwrite on reruns after a duplicate-artifact failure. Current run [47191668883](https://github.com/sw3defy/Creality-Helper-Script-Wiki-K2-Plus/actions/runs/47191668883) completed successfully; live page checks returned HTTP 200.
 
 A previous Home-Z operation caused unexpected rearward movement and motor grinding before a native resistance fault. Cause remains unresolved and physical motion testing is suspended.
 
