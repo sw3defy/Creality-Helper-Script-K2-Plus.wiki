@@ -3,7 +3,7 @@
 | Component | Required port | Status |
 |---|---:|---|
 | Full Fluidd | 4408 | Reversible presentation through the native listener is implemented and offline tested; K2 target acceptance pending. |
-| Full Mainsail | 4409 | Required port; physical service acceptance pending. |
+| Full Mainsail | 4409 | Option 04 dispatch fix is in core 0.3.8-dev; target install/acceptance pending owner approval and live preflight. |
 | Native Creality Moonraker | 7125 | Remains authoritative. |
 | Native Fluidd | Original route on 4408 when Full Fluidd is disabled/removed | No separate native Fluidd port; restoration is mandatory. |
 | Camera integration | Option 05 | Separate feature; not bundled with Fluidd or Mainsail. |

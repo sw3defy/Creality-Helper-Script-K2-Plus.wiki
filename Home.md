@@ -5,14 +5,14 @@ Last updated: 3 December 2026.
 **Public installation and executable releases are disabled.** Historical installer and feature instructions are not current deployment guidance.
 
 
-Offline verification on 3 December: GitHub Actions run [47177703347](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/47177703347) passed all 291 regressions on Python 3.9.25 and 3.15.2 with Node.js 26.13.1. This does not constitute physical feature acceptance.
+Latest offline verification on 3 December: GitHub Actions run [47186300940](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/47186300940) passed all 293 regressions on Python 3.9.25 and 3.15.2 with Node.js 26.13.1 and no skips. The next development core is 0.3.8-dev; its Option 04 Mainsail menu dispatch fix is offline tested. This does not mean Mainsail is installed or physically accepted.
 
 ## Architecture requirements
 
 | Component | Required port | Status |
 |---|---:|---|
 | Full Fluidd | 4408 | Reversible presentation implemented and offline tested; physical target acceptance pending. |
-| Full Mainsail | 4409 | Required architecture; physical service acceptance pending. |
+| Full Mainsail | 4409 | Option 04 dispatch fix in 0.3.8-dev; target install and physical acceptance pending owner approval/preflight. |
 | Native Creality Moonraker | 7125 | Remains authoritative. |
 | Native Fluidd | Original route on 4408 when Full Fluidd is disabled or removed | No separate native Fluidd port. |
 | Camera integration | Option 05, separate | Not bundled with frontend options; acceptance remains pending. |
