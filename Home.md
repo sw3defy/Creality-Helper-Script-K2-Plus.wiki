@@ -4,6 +4,9 @@ Last updated: 3 December 2026.
 
 **Public installation and executable releases are disabled.** Historical installer and feature instructions are not current deployment guidance.
 
+
+Offline verification on 3 December: GitHub Actions run [47176621643](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/47176621643) passed all 291 regressions on Python 3.9.25 and 3.15.2 with Node.js 26.13.1. This does not constitute physical feature acceptance.
+
 ## Architecture requirements
 
 | Component | Required port | Status |
