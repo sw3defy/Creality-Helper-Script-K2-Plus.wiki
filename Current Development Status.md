@@ -2,6 +2,21 @@
 
 ## Current scope — 18 December 2026
 
+Core 0.3.73-dev / recovery v76 remains installed. The
+[0.3.76-dev / v79 review](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v79-functional-review.md)
+is offline only. [CI](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/50333023097)
+passed 669 tests on both Python versions. No new physical acceptance or public
+installer release occurred.
+
+Option 17 now provides opt-in private GitHub history for reconstructed,
+allowlisted numeric settings only. Option 19 remains an independent full private
+archive; Option 20 reviews selected files. Options 13, 15 and 16 remain limited
+or blocked. Option 09 was retired with owner consent.
+
+Earlier instructions below are historical.
+
+## Current scope — 18 December 2026
+
 Core 0.3.73-dev / recovery v76 remains installed. The consolidated
 [0.3.75-dev / v78 review](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v78-functional-completion.md)
 is offline only. [CI](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/50317475544)
