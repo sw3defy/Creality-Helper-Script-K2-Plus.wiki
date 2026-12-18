@@ -2,6 +2,18 @@
 
 ## Current scope — 18 December 2026
 
+Core 0.3.73-dev / recovery v76 remains installed. Core 0.3.77-dev /
+recovery v80 is an offline candidate. [Functional review](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v80-functional-review.md) and
+[CI](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/50349185199) document the verified scope. Public installation remains disabled.
+
+Option 17 adds selected readable GitHub history and separately selected
+age-encrypted recovery. Option 19 remains independent. Option 13 provides
+an independent desktop installer. Options 15 and 16 remain blocked pending
+a complete target-compatible dependency set and runtime acceptance.
+Earlier instructions below are historical.
+
+## Current scope — 18 December 2026
+
 Core 0.3.73-dev / recovery v76 remains installed. The
 [0.3.76-dev / v79 review](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v79-functional-review.md)
 is offline only. [CI](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/50333023097)

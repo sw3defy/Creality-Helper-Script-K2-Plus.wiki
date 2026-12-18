@@ -1,5 +1,23 @@
 # GitHub Configuration Backup
 
+## Current setup — v80 offline candidate
+
+Create your own private repository initialized with a README and a fine-grained
+token restricted to it with Contents read/write. Install Option 14 with Git,
+or Git and age for encrypted recovery. In Option 17, set up the repository,
+choose files separately for readable and encrypted backups, and confirm the
+initial upload. Automatic backups require separate consent.
+
+Read the displayed exclusions and review readable file contents locally.
+For encrypted recovery, provide only the age public recipient. Keep independent
+copies of the private identity off the printer and outside GitHub. Losing it
+can make recovery impossible. Option 20 imports verified files for review;
+native application remains separately gated. No force pushes are used.
+
+[Complete setup and limitations](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v80-functional-review.md)
+
+Earlier instructions below are historical.
+
 Option 17 is an offline v79 candidate, not physically accepted. It uses
 Option 14's optional private Git installation. Option 19 remains usable without
 GitHub or Entware. Option 20 reviews selected snapshots before any separately
