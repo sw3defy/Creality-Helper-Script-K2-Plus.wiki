@@ -1,5 +1,24 @@
 # Development changelog
 
+## Current development status - 18 December 2026
+
+**Public installation and executable releases remain disabled.** Core
+0.3.73-dev / recovery v76 passed scoped functional checks. Full Fluidd uses
+4408, Full Mainsail 4409 and native Moonraker 7125. Native Fluidd returns on
+4408 when Full Fluidd is disabled or removed. Camera Support is separate.
+
+The update took 88.707 s and standalone SSH launch 1.265 s, exceeding the
+30 s and 1 s limits. Both Timelapse panels and saved automatic settings passed
+scoped checks. Recording and export await a normal authorized print.
+
+The offline v77 candidate prepares private selective restore reviews. Native
+application remains locked. [Physical report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v76-physical-acceptance.md)
+and [candidate details](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v77-selective-restore-review.md)
+describe the scope. [Live Web Wiki](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/).
+
+
+### Historical record
+
 ## 3 December 2026
 
 - Fixed a Pages deployment artifact discovery issue: rerun attempt 2 could not find the uploaded `github-pages` artifact. The workflow removes only earlier same-run `github-pages` artifacts and then uses the official Pages uploader/deployer; fresh run [47193270807](https://github.com/sw3defy/Creality-Helper-Script-Wiki-K2-Plus/actions/runs/47193270807) passed. This is documentation infrastructure, not product acceptance.

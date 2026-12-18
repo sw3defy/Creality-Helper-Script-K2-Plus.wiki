@@ -1,5 +1,13 @@
 # Ports and frontend architecture
 
+## Current ports
+
+Full Fluidd 4408, Full Mainsail 4409 and native Moonraker 7125 are required.
+Native Fluidd returns on 4408 when Full Fluidd is disabled or removed.
+The v76 update passed scoped readiness and snapshot checks.
+
+### Historical record
+
 | Component | Required port | Status |
 |---|---:|---|
 | Full Fluidd | 4408 | Reversible presentation through the native listener is implemented and offline tested; K2 target acceptance pending. |

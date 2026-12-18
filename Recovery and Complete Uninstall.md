@@ -1,5 +1,13 @@
 # Recovery and Complete Uninstall
 
+## Current recovery scope
+
+User backup and review archives remain outside the removable installation.
+The offline v77 Option 20 prepares private selective reviews only. Native
+application remains locked pending exact approval and verified rollback.
+
+### Historical record
+
 Every feature must have a reversible recovery route independent of Moonraker, Fluidd, Mainsail and other add-ons.
 
 - **Revert to Stock:** disable Helper Script additions and return to native operation while preserving current calibration, CFS settings, network configuration, history, databases and personal files.
