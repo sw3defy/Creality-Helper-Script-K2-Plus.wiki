@@ -1,5 +1,15 @@
 # Recovery and Complete Uninstall
 
+## Current scope — 18 December 2026
+
+Options 31 and 32 retain guarded recovery and separately confirmed uninstall.
+The offline v78 Option 20 adds an exact-policy journaled selective restore with
+independent rollback. Native application remains locked until an exact target
+and live safety state are verified and approved. User backups and stock
+references remain preserved.
+
+Earlier status below is historical.
+
 ## Current recovery scope
 
 User backup and review archives remain outside the removable installation.

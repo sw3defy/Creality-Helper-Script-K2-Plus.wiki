@@ -1,5 +1,13 @@
 # Ports and frontend architecture
 
+## Current scope — 18 December 2026
+
+Full Fluidd uses 4408, Full Mainsail 4409 and native Moonraker 7125. Native
+Fluidd returns on 4408 when Full Fluidd is disabled or removed. Camera Support
+remains separate. v78 is offline only; v76 remains installed.
+
+Earlier status below is historical.
+
 ## Current ports
 
 Full Fluidd 4408, Full Mainsail 4409 and native Moonraker 7125 are required.

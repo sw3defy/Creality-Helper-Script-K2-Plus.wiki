@@ -1,6 +1,16 @@
 # Development changelog
 
-## Current development status - 18 December 2026
+## Current scope — 18 December 2026
+
+Core 0.3.73-dev / recovery v76 remains installed. The consolidated
+[0.3.75-dev / v78 review](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v78-functional-completion.md)
+is offline only. [CI](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/50317475544)
+passed 656 tests on both Python versions. No new physical acceptance or public
+installer release occurred. No additional menu entries were retired.
+
+Earlier status below is historical.
+
+## Earlier v76 development status (historical)
 
 **Public installation and executable releases remain disabled.** Core
 0.3.73-dev / recovery v76 passed scoped functional checks. Full Fluidd uses

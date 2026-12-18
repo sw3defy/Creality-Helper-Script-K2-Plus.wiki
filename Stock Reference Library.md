@@ -1,5 +1,13 @@
 # Stock Reference Library
 
+## Current scope — 18 December 2026
+
+The installed v76 update preserved the approved reference and retained recovery
+bundles. Offline v78 retains the same preservation policy. No reference was
+regenerated or published.
+
+Earlier status below is historical.
+
 ## Current reference status
 
 The v76 update preserved the approved reference and retained recovery bundles.

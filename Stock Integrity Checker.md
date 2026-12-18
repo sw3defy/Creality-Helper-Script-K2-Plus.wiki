@@ -1,5 +1,12 @@
 # Stock Integrity Checker
 
+## Current scope — 18 December 2026
+
+Scoped verification and comprehensive audits have distinct purposes. The v78
+candidate is offline only. No new physical stock scan was performed.
+
+Earlier status below is historical.
+
 ## Current verification scope
 
 v76 scoped integrity and ownership checks passed. Comprehensive audits remain
