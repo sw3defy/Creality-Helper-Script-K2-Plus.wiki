@@ -1,5 +1,17 @@
 # GitHub Configuration Backup
 
+## Current scope — 19 December 2026
+
+Synthetic encrypted recovery passed independent decryption and Option 20
+review. Full Git history failed because the private chroot lacked a random
+device. The v81 offline candidate corrects this with a private read-only
+device binding. Live GitHub setup and upload require separate authorization
+for a user-owned private repository. No actual configuration was uploaded.
+
+[Physical report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v80-physical-acceptance.md) · [Offline correction](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v81-functional-review.md)
+
+Earlier instructions below are historical.
+
 ## Current setup — v80 offline candidate
 
 Create your own private repository initialized with a README and a fine-grained

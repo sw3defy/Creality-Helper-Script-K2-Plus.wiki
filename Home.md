@@ -1,5 +1,24 @@
 # Stock First — current project status
 
+## Current verified status — 19 December 2026
+
+Core 0.3.77-dev / recovery v80 is installed after one scoped acceptance.
+Core 0.3.78-dev / recovery v81 is offline only. Public installation remains
+disabled. Fluidd 4408, Mainsail 4409, native Moonraker 7125 and JPEG snapshots
+passed scoped checks. Timelapse panels and settings passed; recording awaits
+a normal authorized print. Core, startup and Option 14 timing limits failed.
+
+Git and age ran in private Entware. Synthetic encrypted recovery passed
+independent decryption and selective review. Git history exposed a missing
+random device, corrected in the offline candidate. Options 15 and 16 passed
+emulated dependency checks, while managed lifecycle and native authentication
+remain unverified. HelixScreen desktop setup passed in isolation; graphical
+launch and native touchscreen integration remain unverified.
+
+[Physical report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v80-physical-acceptance.md) · [Offline correction](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v81-functional-review.md) · [CI](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/50434804509)
+
+Earlier instructions below are historical and do not authorize deployment.
+
 ## Current scope — 18 December 2026
 
 Core 0.3.73-dev / recovery v76 remains installed. Core 0.3.77-dev /
