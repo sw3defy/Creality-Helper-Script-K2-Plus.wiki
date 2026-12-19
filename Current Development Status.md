@@ -1,6 +1,18 @@
+## v82 offline development - 19 December 2026
+
+Core 0.3.79-dev / recovery v82 is the consolidated offline candidate.
+Installed v80 remains unchanged. Options 15 and 16 now have managed
+OctoEverywhere and Mobileraker lifecycles. Physical service, cloud pairing,
+notifications and timing acceptance remain pending. Public installation
+is disabled. Native Moonraker and Klipper are preserved.
+
+[CI](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/50478996035) passed 688 tests on both Python versions, with one optional skip.
+
+[Functional review](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v82-functional-review.md)
+
 # Current development status — 3 December 2026
 
-## Current verified status — 19 December 2026
+## Earlier verified status — 19 December 2026
 
 Core 0.3.77-dev / recovery v80 is installed after one scoped acceptance.
 Core 0.3.78-dev / recovery v81 is offline only. Public installation remains
