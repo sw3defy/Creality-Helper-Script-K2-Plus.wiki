@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Current Development Status]]
+- [[Modular Git Releases]]
 - [[Ports and Frontends]]
 - [[Stock Reference Library]]
 - [[Stock Integrity Checker]]

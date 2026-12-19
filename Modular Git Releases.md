@@ -1,0 +1,15 @@
+# Modular Git Releases
+
+## Modular Git migration — 19 December 2026
+
+Core 0.3.85-dev / recovery v88 is a development candidate. The owner printer remains on v87. Feature code can be managed independently through Option 27. Public installation remains disabled.
+
+[Architecture and migration](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/02351fdf6043a6887f4558a1e2f35d87d2194f8f/docs/modular-git-architecture.md) · [Development release](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/releases/tag/core-v0.3.85-dev) · [Source CI](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/50543391821)
+
+Earlier status below is historical.
+
+## Using the release manager
+
+Option 27 checks core and feature releases separately. Installing feature release code leaves running services and settings intact. Use the feature's own Update or Repair action to apply it. Removing release code preserves installed services and private data. Core updates use an isolated Git fetch when available and a verified archive otherwise.
+
+Options 31 and 32 retain the separate stock-mode and complete-uninstall recovery paths. Native components, the approved reference and retained recovery bundles remain protected. Physical migration and performance acceptance require separate authorization.
