@@ -1,3 +1,11 @@
+## Guarded v84 installation — 19 December 2026
+
+The owner-installed baseline is Core 0.3.81-dev / recovery v84. The guarded update returned to the menu and preserved registered feature states. Update to ready menu took 202.083 seconds, exceeding the 30-second limit. No repeat installation was performed. Public installation stays disabled.
+
+[Installation record](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v84-installation.md)
+
+Earlier instructions and measurements below are historical.
+
 ## Consolidated offline performance candidate — 19 December 2026
 
 Core 0.3.81-dev / recovery v84 consolidates guarded core staging, transaction
