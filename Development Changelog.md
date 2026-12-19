@@ -1,3 +1,9 @@
+## v82 physical acceptance — 19 December 2026
+
+Installed Core 0.3.79-dev / recovery v82. Scoped native checks passed, Options 15/16 were installed disabled, and synthetic Git history passed. Core and companion operations exceeded their time limits. Cloud pairing and managed service operation remain pending.
+
+[Acceptance report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v82-physical-acceptance.md)
+
 ## v82 offline development - 19 December 2026
 
 Core 0.3.79-dev / recovery v82 is the consolidated offline candidate.

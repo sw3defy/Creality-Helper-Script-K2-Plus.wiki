@@ -1,3 +1,7 @@
+## Physical Git history correction — 19 December 2026
+
+The v82 private Git namespace created and read back a synthetic sanitized history successfully. No real configuration, credentials or remote repository were used. Live setup and upload require separate authorization.
+
 # GitHub Configuration Backup
 
 ## Current scope — 19 December 2026

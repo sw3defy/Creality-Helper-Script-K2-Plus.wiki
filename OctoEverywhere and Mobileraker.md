@@ -1,3 +1,7 @@
+## Physical local installation — 19 December 2026
+
+Both pinned payloads installed disabled. The target interpreter and direct native read-only API readiness passed. Activation connects to the selected external service and requires separate consent. Cloud pairing, notification delivery and physical boot recovery remain unverified. Scoped transactions took 85.058 s and 85.140 s, exceeding the 15 s limit.
+
 # Options 15 and 16
 
 The v82 offline candidate provides independently managed OctoEverywhere and
