@@ -1,3 +1,13 @@
+## v87 guarded installation — 19 December 2026
+
+Core 0.3.84-dev / recovery v87 is installed. Native readiness and registered
+feature states passed. The complete update took 84.084 seconds excluding
+transfer, exceeding the 30-second limit. Public installation stays disabled.
+
+[Installation evidence](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v87-installation.md)
+
+Earlier instructions and measurements below are historical.
+
 ## v87 offline speed correction — 19 December 2026
 
 Core 0.3.82-dev / recovery v85 remains installed. The v87 candidate removes
