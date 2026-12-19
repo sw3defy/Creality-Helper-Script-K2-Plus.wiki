@@ -1,3 +1,13 @@
+## v87 offline speed correction — 19 December 2026
+
+Core 0.3.82-dev / recovery v85 remains installed. The v87 candidate removes
+duplicate preparation and native Fluidd reference work. Physical performance
+remains unverified. Public installation stays disabled.
+
+[Candidate design and identity](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/core-speed-correction-v87.md) · [Source CI](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/50532667709)
+
+Earlier instructions and measurements below are historical.
+
 ## v85 installation and v86 candidate — 19 December 2026
 
 Core 0.3.82-dev / recovery v85 is installed. The guarded update took
