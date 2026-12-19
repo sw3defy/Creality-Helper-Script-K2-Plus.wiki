@@ -1,3 +1,14 @@
+## Offline performance candidate - 19 December 2026
+
+The installed core remains 0.3.79-dev / recovery v82. Core 0.3.80-dev /
+recovery v83 removes duplicate companion staging and reuses transaction-scoped
+verification. Physical performance remains unverified. Public installation
+stays disabled.
+
+[Performance record and package identity](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/project-wide-performance-v83.md) | [Source CI](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/50500727408)
+
+Earlier instructions and measurements below are historical.
+
 ## Current physical status — 19 December 2026
 
 Core 0.3.79-dev / recovery v82 is installed after one guarded update. Scoped native integrity and readiness passed. Options 15/16 are locally installed disabled. Synthetic Git history passed. Core launch to ready menu took 95.070 s; companion scoped transactions took 85.058 s and 85.140 s, exceeding the respective 30 s and 15 s limits. Cloud activation, pairing and boot recovery remain unverified. Public installation is disabled.

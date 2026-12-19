@@ -1,5 +1,16 @@
 # Ports and frontend architecture
 
+## Offline performance candidate - 19 December 2026
+
+The installed core remains 0.3.79-dev / recovery v82. Core 0.3.80-dev /
+recovery v83 removes duplicate companion staging and reuses transaction-scoped
+verification. Physical performance remains unverified. Public installation
+stays disabled.
+
+[Performance record and package identity](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/project-wide-performance-v83.md) | [Source CI](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/50500727408)
+
+Earlier instructions and measurements below are historical.
+
 ## Current scope — 18 December 2026
 
 Full Fluidd uses 4408, Full Mainsail 4409 and native Moonraker 7125. Native
