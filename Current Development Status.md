@@ -1,3 +1,11 @@
+> **Current offline review:** Core 0.3.101-dev / Recovery v96. The development
+> printer remains on 0.3.99-dev / v96. Public installation is disabled.
+> Option 06 is blocked for safe automatic saving and motion. The separate
+> HelixScreen desktop installer is available in source. No physical work ran.
+
+[Functional review](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/a9000c6aa4633d05e64ec044d00029fbfd4a6daa/docs/final-functional-review.md) |
+[Physical register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/a9000c6aa4633d05e64ec044d00029fbfd4a6daa/docs/final-physical-acceptance.md)
+
 # Finalized interface - offline review
 
 Core 0.3.100-dev / Recovery v96 is the offline interface candidate. Physical acceptance has not begun.

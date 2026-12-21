@@ -1,8 +1,16 @@
 # Helper Script Interface
 
-Core 0.3.100-dev / Recovery v96 is an offline source candidate awaiting owner review. No physical acceptance was performed and public installation remains disabled.
+Core 0.3.101-dev / Recovery v96 is an offline source candidate awaiting owner review. No physical acceptance was performed and public installation remains disabled.
 
-[Colored terminal previews](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/interface-preview.html) | [Web interface guide](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/interface/) | [Source dispatch](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/545a01a766368e7b6e52ed929d3e046293f9cab1/docs/interface-finalization.md)
+[Colored terminal previews](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/calibration-interface-preview.html) | [Web interface guide](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/interface/) | [Source dispatch](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/a9000c6aa4633d05e64ec044d00029fbfd4a6daa/docs/interface-finalization.md)
+
+Option 06 remains blocked for safe automatic saving and motion. Option 08
+supports a separate Linux desktop. The 22-option review and physical register
+distinguish earlier evidence from pending acceptance.
+
+[Functional review](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/a9000c6aa4633d05e64ec044d00029fbfd4a6daa/docs/final-functional-review.md) |
+[Calibration design](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/a9000c6aa4633d05e64ec044d00029fbfd4a6daa/docs/input-calibration-design.md) |
+[Advanced macro assessment](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/a9000c6aa4633d05e64ec044d00029fbfd4a6daa/docs/advanced-macro-assessment.md)
 
 ## Visible menu
 
@@ -13,7 +21,7 @@ Core 0.3.100-dev / Recovery v96 is an offline source candidate awaiting owner re
 | 03  |  Install / Update Full Fluidd |
 | 04  |  Install / Update Full Mainsail |
 | 05  |  Camera Support |
-| 06  |  Input Shaper Analysis |
+| 06  |  A Better Input Calibration |
 | 07  |  Timelapse |
 | 08  |  HelixScreen |
 | 09  |  Entware Package Manager |
@@ -31,4 +39,4 @@ Core 0.3.100-dev / Recovery v96 is an offline source candidate awaiting owner re
 | 21  |  Disable All Add-ons (Stock Mode) |
 | 22  |  Uninstall Helper Script and Restore Stock |
 
-The shared confirmation is `Do you want to proceed? (y/n):`. Empty input, no, EOF and Ctrl+C cancel. Installed status is not a live health check. Native restoration, account pairing, live uploads and hardware operations require separate authorization.
+The shared confirmation is `Do you want to proceed: yes (y) / no (n)?`. Empty input, no, EOF and Ctrl+C cancel. Installed status is not a live health check. Native restoration, account pairing, live uploads and hardware operations require separate authorization.
