@@ -1,3 +1,11 @@
+## Core 0.3.92-dev / Recovery v95 - 21 December 2026
+
+One guarded Git update completed in 132.205 seconds through the ready menu. Scoped native protection passed, native services were ready and no transaction remained pending. The 30-second limit failed. The new verification changes apply to future updates.
+
+[Development release](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/releases/tag/core-v0.3.92-dev)
+
+Earlier status below is historical.
+
 ## Modular Git migration — 19 December 2026
 
 Core 0.3.85-dev / recovery v88 is a development candidate. The owner printer remains on v87. Feature code can be managed independently through Option 27. Public installation remains disabled.
