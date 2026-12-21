@@ -1,3 +1,7 @@
+## v1.0.0 - staged for release approval
+
+The owner accepted the measured v99 timing deviations. Core 0.3.99-dev / Recovery v96 retains direct Git and passed scoped native protection. The v98-driven update took 34.465 s excluding confirmation waits; standalone startup took 3.306 s. Both exceeded the original limits. Public installation remains disabled pending final approval. [Release record, proposed command and limitations](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v1.0.0-release.md).
+
 ## v87 guarded installation — 19 December 2026
 
 Core 0.3.84-dev / recovery v87 is installed. Native readiness and registered
