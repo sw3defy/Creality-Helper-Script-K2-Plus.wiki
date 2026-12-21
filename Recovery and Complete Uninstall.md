@@ -1,3 +1,13 @@
+# Finalized interface - offline review
+
+Option 21 disables add-ons without deleting their installed payloads. Option 22 separately confirms removal of verified owned components. The stock reference and independent recovery are preserved.
+
+[22-option interface](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/interface/) | [Colored previews](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/interface-preview.html) | [Source and dispatch](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/545a01a766368e7b6e52ed929d3e046293f9cab1/docs/interface-finalization.md)
+
+Public installation remains disabled. Earlier entries below are historical.
+
+---
+
 ## v1.0.0 - staged for release approval
 
 The owner accepted the measured v99 timing deviations. Core 0.3.99-dev / Recovery v96 retains direct Git and passed scoped native protection. The v98-driven update took 34.465 s excluding confirmation waits; standalone startup took 3.306 s. Both exceeded the original limits. Public installation remains disabled pending final approval. [Release record, proposed command and limitations](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v1.0.0-release.md).

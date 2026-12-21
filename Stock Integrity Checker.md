@@ -1,3 +1,13 @@
+# Finalized interface - offline review
+
+Stock reference inspection is available under Option 01. Menu metadata does not establish a live integrity result.
+
+[22-option interface](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/interface/) | [Colored previews](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/interface-preview.html) | [Source and dispatch](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/545a01a766368e7b6e52ed929d3e046293f9cab1/docs/interface-finalization.md)
+
+Public installation remains disabled. Earlier entries below are historical.
+
+---
+
 ## v87 guarded installation — 19 December 2026
 
 Core 0.3.84-dev / recovery v87 is installed. Native readiness and registered

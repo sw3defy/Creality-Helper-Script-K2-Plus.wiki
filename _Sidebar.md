@@ -1,6 +1,7 @@
 **Stock First**
 
 - [[Home]]
+- [[Helper Script Interface]]
 - [[Current Development Status]]
 - [[Modular Git Releases]]
 - [[Ports and Frontends]]
