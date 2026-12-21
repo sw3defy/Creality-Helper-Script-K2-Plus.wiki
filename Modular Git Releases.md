@@ -1,4 +1,10 @@
-# Direct Git checkout execution - Core 0.3.93-dev / Recovery v96
+# Direct Git checkout execution - Core 0.3.94-dev / Recovery v96
+
+## Direct Git update — 21 December 2026
+
+Core 0.3.94-dev / Recovery v96 is selected on the development printer. One authorized direct Git update took 47.751 s through the ready menu, above the 30 s maximum. The guarded native boundary passed; Klipper and Moonraker were ready and no direct transaction remained. Public installation remains disabled.
+
+[Update record](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v94-installation.md)
 
 ## Direct Git migration and uninstall correction — 21 December 2026
 
