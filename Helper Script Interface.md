@@ -1,6 +1,6 @@
 # Helper Script Interface
 
-The consolidated 0.3.103-dev / v96 candidate has 23 visible options. Internal
+The consolidated 0.3.104-dev / v97 candidate has 23 visible options. Internal
 feature IDs remain stable. Printer facts and installed states are detected and
 refreshed with R. Unknown values remain unknown.
 
@@ -65,3 +65,11 @@ distinguish earlier evidence from pending acceptance.
 | 22  |  Uninstall Helper Script and Restore Stock |
 
 The shared confirmation is `Do you want to proceed: yes (y) / no (n)?`. Empty input, no, EOF and Ctrl+C cancel. Installed status is not a live health check. Native restoration, account pairing, live uploads and hardware operations require separate authorization.
+
+
+## Operation progress
+
+The development candidate shows a shared progress bar, percentage and phase
+for applicable install, update, removal and recovery operations. Percentages
+follow measured downloads or completed stages. Completion reaches 100% only
+after success. This is verified offline; physical display acceptance is pending.

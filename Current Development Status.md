@@ -1,17 +1,16 @@
 # Current Development Status
 
-Core 0.3.103-dev / Recovery v96 is the consolidated offline candidate.
-The owner-reported installed baseline remains 0.3.99-dev / v96.
+Core 0.3.104-dev / Recovery v97 is the development candidate. The selected
+printer baseline remains 0.3.99-dev / v96. Public installation is disabled.
 
-Advanced Klipper Macros, targeted Moonraker source restoration and supported
-selective configuration restoration are implemented in source. The 23-option
-interface preserves internal IDs. Native touchscreen HelixScreen integration,
-physical calibration, native restores, cloud pairing and live backup remain
-unverified or separately authorized. Home-Z remains held.
+The shared progress display is implemented and checked offline. Read-only
+preflight found active integrations and no verified native CFS mechanical-idle
+signal. The installed recovery guard therefore cannot authorize Complete
+Uninstall. No uninstall, fresh install or hardware operation was performed.
+Native configuration and service changes require exact separate approval.
 
-The public installer is disabled. See [[Helper Script Interface]],
-[[Advanced Klipper Macros]], [[Native Configuration Restore]] and
-[the acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/94f5167572c3bfddeb41d2f88903c67e8b45192f/docs/final-physical-acceptance.md).
+[Physical acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v104-physical-acceptance.md) |
+[Development release](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/releases/tag/core-v0.3.104-dev)
 
 ---
 
