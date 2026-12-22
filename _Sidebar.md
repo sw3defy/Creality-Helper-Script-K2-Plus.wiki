@@ -7,6 +7,8 @@
 - [[Ports and Frontends]]
 - [[Stock Reference Library]]
 - [[Stock Integrity Checker]]
+- [[Advanced Klipper Macros]]
+- [[Native Configuration Restore]]
 - [[Recovery and Complete Uninstall]]
 - [[GitHub Configuration Backup]]
 - [[OctoEverywhere and Mobileraker]]
