@@ -1,5 +1,13 @@
 # Finalized interface - offline review
 
+## Current development installation
+
+Core 0.3.107-dev / Recovery v99 is installed on the development printer. The guarded core update and scoped native checks passed. Config Restore 1.1.1 completed a private comparison without native application. Camera, native macro registration, account pairing and final recovery acceptance remain pending. Public installation stays disabled. [Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v107-remaining-acceptance.md)
+
+---
+
+Earlier notes
+
 The finalized 22-option interface is an offline source candidate. The last physically accepted implementation remains the installed baseline.
 
 [22-option interface](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/interface/) | [Colored previews](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/interface-preview.html) | [Source and dispatch](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/545a01a766368e7b6e52ed929d3e046293f9cab1/docs/interface-finalization.md)

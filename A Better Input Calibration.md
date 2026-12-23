@@ -1,5 +1,13 @@
 # A Better Input Calibration
 
+## Current status
+
+Input Shapers 2.2.0 is selected. Native registration, reload and physical calibration remain separately authorized. Home-Z stays held. [Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v107-remaining-acceptance.md)
+
+---
+
+Earlier notes
+
 Visible Option 06 retains the scoped X/Y native fitting and four-field save
 coordinator. A successful authorized calibration also retains normalized X/Y
 spectra when available for [[Advanced Klipper Macros]]. Older results may lack

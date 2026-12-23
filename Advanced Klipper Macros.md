@@ -1,5 +1,13 @@
 # Advanced Klipper Macros
 
+## Current status
+
+Advanced Macros 1.1.0 is selected. Native command discovery now uses supported read-only interfaces. Native registration and reload still require exact approval. [Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v107-remaining-acceptance.md)
+
+---
+
+Earlier notes
+
 Visible Option 07 manages Resonance Graphs and Bed Mesh Comparison independently.
 Both use exact reversible native registrations. A separately authorized Klipper
 reload is required before the commands appear in Fluidd and Mainsail.
