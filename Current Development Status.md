@@ -1,3 +1,13 @@
+## Current physical acceptance
+
+Core 0.3.106-dev / recovery v99 is installed with direct Git execution. Fluidd and Mainsail are active; scoped native readiness passed. Selective Restore stopped before native writes. Camera, calibration, cloud pairing and stock-mode gates remain open. Public installation is disabled.
+
+[23-option acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/701ba1f6d5085127c246ec01612eec44ba327c9f/docs/v106-physical-acceptance.md)
+
+---
+
+## Earlier records
+
 # Current Development Status
 
 Core 0.3.104-dev / Recovery v97 is the development candidate. The selected

@@ -1,3 +1,13 @@
+## Current interface
+
+The installed development core presents 23 consecutive options. Options 05–08 and 15 retain the safety and compatibility gates recorded in the physical register. The menu shows registry status and does not imply full native behavioral parity. Public installation is disabled.
+
+[23-option acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/701ba1f6d5085127c246ec01612eec44ba327c9f/docs/v106-physical-acceptance.md)
+
+---
+
+## Earlier records
+
 # Helper Script Interface
 
 The consolidated 0.3.104-dev / v97 candidate has 23 visible options. Internal

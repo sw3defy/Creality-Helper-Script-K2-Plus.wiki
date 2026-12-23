@@ -1,3 +1,13 @@
+## Current recovery status
+
+The previous installation was completely removed with registered Git cleanup, then a fresh core was installed. Stock Mode still requires verified CFS mechanical inactivity. Complete Uninstall has a separate guard after all add-ons are disabled. The fresh-version recovery cycle remains pending.
+
+[23-option acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/701ba1f6d5085127c246ec01612eec44ba327c9f/docs/v106-physical-acceptance.md)
+
+---
+
+## Earlier records
+
 # Recovery and Complete Uninstall
 
 Visible Option 22 disables add-ons for Stock Mode. Option 23 separately
