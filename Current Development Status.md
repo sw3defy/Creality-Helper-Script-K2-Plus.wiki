@@ -1,3 +1,11 @@
+# Current Development Status
+
+Core 0.3.107-dev / recovery v99 remains installed. The 0.3.108-dev candidate corrects calibration cancellation. Native registration and reload remain pending because the live print-state gate did not pass. Public installation stays disabled. [Acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v108-native-integration-acceptance.md).
+
+---
+
+## Earlier records
+
 ## Current physical acceptance
 
 Core 0.3.106-dev / recovery v99 is installed with direct Git execution. Fluidd and Mainsail are active; scoped native readiness passed. Selective Restore stopped before native writes. Camera, calibration, cloud pairing and stock-mode gates remain open. Public installation is disabled.
