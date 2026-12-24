@@ -1,3 +1,13 @@
+## Current status - 24 December 2026
+
+Option 13: User-created private GitHub repository, repository-scoped credentials entered privately, explicit upload authorization, readable history and encrypted recovery. The first genuine upload remains pending; do not disclose secrets.
+
+**Public installation remains disabled.** [Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md) | [Live Web Wiki](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/)
+
+---
+
+**Historical records below:** old versions, numbering and installation instructions are retained as evidence, not current deployment instructions.
+
 # Finalized interface - offline review
 
 Option 12 opens GitHub Configuration Backup. Live private repository connection and uploads still require separate authorization.

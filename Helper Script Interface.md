@@ -1,3 +1,13 @@
+## Current status - 24 December 2026
+
+Core 0.3.109-dev has 23 consecutive menu options, clear confirmations, and phase progress percentages. Current acceptance is linked below. Older 22-option numbering is historical.
+
+**Public installation remains disabled.** [Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md) | [Live Web Wiki](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/)
+
+---
+
+**Historical records below:** old versions, numbering and installation instructions are retained as evidence, not current deployment instructions.
+
 ## Current interface
 
 The installed development core presents 23 consecutive options. Options 05–08 and 15 retain the safety and compatibility gates recorded in the physical register. The menu shows registry status and does not imply full native behavioral parity. Public installation is disabled.

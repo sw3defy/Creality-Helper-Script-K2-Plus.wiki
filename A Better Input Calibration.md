@@ -1,3 +1,13 @@
+## Current status - 24 December 2026
+
+Option 06: Input Shapers 2.2.1 is selected and registered; A_BETTER_INPUT_CALIBRATION is absent in live Klipper. Safe discovery and separately authorized physical X/Y calibration and scoped saving remain pending. Home-Z is held. Do not restart solely to clear the gate. [Activation guidance](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/native-startup-activation.md).
+
+**Public installation remains disabled.** [Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md) | [Live Web Wiki](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/)
+
+---
+
+**Historical records below:** old versions, numbering and installation instructions are retained as evidence, not current deployment instructions.
+
 # A Better Input Calibration
 
 ## Current status

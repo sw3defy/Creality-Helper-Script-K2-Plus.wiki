@@ -1,3 +1,13 @@
+## Current status - 24 December 2026
+
+The current feature set contains 23 options, with 14 accepted in their recorded scope. Earlier 22-option review is historical.
+
+**Public installation remains disabled.** [Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md) | [Live Web Wiki](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/)
+
+---
+
+**Historical records below:** old versions, numbering and installation instructions are retained as evidence, not current deployment instructions.
+
 # Final functional requirements review
 
 Source-only review of the 22 visible options. The menu maps to stable internal

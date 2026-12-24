@@ -1,3 +1,13 @@
+## Current status - 24 December 2026
+
+Option 01: Prior scoped reference and recovery acceptance retained. Core 0.3.109-dev / Recovery v99 is installed.
+
+**Public installation remains disabled.** [Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md) | [Live Web Wiki](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/)
+
+---
+
+**Historical records below:** old versions, numbering and installation instructions are retained as evidence, not current deployment instructions.
+
 # Finalized interface - offline review
 
 Option 01 opens the Stock Reference & Recovery Library.

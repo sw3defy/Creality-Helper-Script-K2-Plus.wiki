@@ -1,3 +1,13 @@
+## Current status - 24 December 2026
+
+Core 0.3.109-dev / Recovery v99 is installed on the development printer. Direct Git execution and 23 consecutive menu options are active. Latest update: 32.963 seconds through the ready menu (30 s maximum). Scoped native protection passed; no pending transaction was detected. 14 options passed within their recorded scope. Camera is active and accepted; Timelapse recording/export await normal use. Calibration and advanced macros are registered but not active. OctoEverywhere and Mobileraker are installed/active and await pairing. Private GitHub setup, exact selective restoration, Stock Mode and Complete Uninstall remain pending. Home-Z and native reload safety requirements remain in place. Performance optimization is deferred until functional acceptance is finished.
+
+**Public installation remains disabled.** [Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md) | [Live Web Wiki](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/)
+
+---
+
+**Historical records below:** old versions, numbering and installation instructions are retained as evidence, not current deployment instructions.
+
 # Finalized interface - offline review
 
 ## Current development installation

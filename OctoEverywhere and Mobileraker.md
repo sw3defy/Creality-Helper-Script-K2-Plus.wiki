@@ -1,3 +1,13 @@
+## Current status - 24 December 2026
+
+Options 11 and 12: Both managed 1.0.0 services are installed and active. Owner pairing and Mobileraker notification delivery remain pending; no cloud pairing acceptance is claimed.
+
+**Public installation remains disabled.** [Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md) | [Live Web Wiki](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/)
+
+---
+
+**Historical records below:** old versions, numbering and installation instructions are retained as evidence, not current deployment instructions.
+
 # Finalized interface - offline review
 
 Options 10 and 11 manage OctoEverywhere and Mobileraker Companion. External account pairing remains separately authorized.

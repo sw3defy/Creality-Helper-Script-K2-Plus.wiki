@@ -1,3 +1,13 @@
+## Current status - 24 December 2026
+
+Options 03 and 04: Full Fluidd 4408 and Full Mainsail 4409, active with prior scoped passes. Native Moonraker 7125 remains authoritative. Option 05 Camera Support 1.9.15 is active, with live video and valid JPEG snapshots verified in both full frontends.
+
+**Public installation remains disabled.** [Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md) | [Live Web Wiki](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/)
+
+---
+
+**Historical records below:** old versions, numbering and installation instructions are retained as evidence, not current deployment instructions.
+
 # Finalized interface - offline review
 
 Options 03 and 04 manage Full Fluidd (4408) and Full Mainsail (4409). Option 05 manages Camera Support. Native Moonraker remains on 7125.

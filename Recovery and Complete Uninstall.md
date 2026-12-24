@@ -1,3 +1,13 @@
+## Current status - 24 December 2026
+
+Option 22 Stock Mode and Option 23 Complete Uninstall are distinct. Core 0.3.109-dev uses scoped static safety checks for non-actuating feature removal; native reload still requires verified CFS safety and separate approval. Final-version physical acceptance is pending. Earlier successful guarded removal and fresh install evidence is retained.
+
+**Public installation remains disabled.** [Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md) | [Live Web Wiki](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/)
+
+---
+
+**Historical records below:** old versions, numbering and installation instructions are retained as evidence, not current deployment instructions.
+
 ## Current recovery status
 
 The previous installation was completely removed with registered Git cleanup, then a fresh core was installed. Stock Mode still requires verified CFS mechanical inactivity. Complete Uninstall has a separate guard after all add-ons are disabled. The fresh-version recovery cycle remains pending.
