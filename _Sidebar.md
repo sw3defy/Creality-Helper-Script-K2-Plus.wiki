@@ -1,3 +1,5 @@
+**Merry Christmas from Sw3Defy!** [Project update](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/wiki)
+
 **Stock First**
 
 - [[Home]]
